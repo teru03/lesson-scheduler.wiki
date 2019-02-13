@@ -6,18 +6,28 @@ lesson schedulerプラグインは、その名の通り、クラブや部活な�
 ## 利用イメージ
 
 * 練習日程を登録する際には、よく使う練習場所、練習時間を登録しておけば、選択するだけで登録できるので、日々の更新作業が楽に行えます。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-1.png)
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-2.png)
 
 * バージョン1.2.0からは一覧に表示するユーザプロフィールのフィールドを選択すること、それによりソートすることが可能になりました。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-3.png)
+
+* 日付、場所、時間を選択して登録するだけで練習日程を公開できます。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-4.png)
 
 * 登録した練習日程や、メンバーの出欠状況は、ショートコード[lesson scheduler]or[lesson_scheduler]を組み込むことで、固定ページ等に表示することができます。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-5.png)
+
+* テンプレートを使用する場合はlesson schedulerを選択してください。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-6.png)
 
 * Twentysixteenでの表示サンプルはこんな感じです。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-7.png)
 
     尚、日程、場所、時間のみ、ログインしていなくても参照できるので、外部の方に見てもらうこともできます。
 
-* バージョン１．１．７以降はコメント入力が可能になりました。遅刻や早退などの時間を入れたりしてご利用ください。
-
-* モバイルの場合、練習日をクリックすることで、その練習日の詳細をみることができるようになりました。
+* サンプルのテンプレートの場合、練習日をクリックすることで、その練習日の詳細をみることができるようになっています。
+![練習日程の設定](https://github.com/teru03/lesson-scheduler/blob/master/screenshot-8.png)
 
 
 ## プラグインの使用方法
