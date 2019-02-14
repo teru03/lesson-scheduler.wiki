@@ -39,7 +39,7 @@ lesson schedulerプラグインは、その名の通り、クラブや部活な�
 3. template-lessonscheduler.phpを、wp-content/themes/ご利用のテーマ名 ディレクトリ以下にコピーする
 4. 固定ページのテンプレートにて、lesson-schedulerを選択する
 
-* template-lessonscheduler.phpは自由に編集してください。その際、練習内容、ユーザー情報、出欠情報などを取得できる関数を用意しています。詳細はこちらのページへ
+* template-lessonscheduler.phpは自由に編集してください。その際、練習内容、ユーザー情報、出欠情報などを取得できる関数を用意しています。詳細は[こちらのページ](https://github.com/teru03/lesson-scheduler/wiki/lesson-scheduler-ユーザー関数)へ
 
 ## バージョン
 ### 1.2.0
